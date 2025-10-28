@@ -10,12 +10,6 @@ A simple TypeScript library providing structured country and state data with com
 - 📦 Fully typed with TypeScript
 - 🚀 Zero dependencies
 
-## Installation
-
-```bash
-npm install country-state-data
-```
-
 ## File Structure
 
 ```
